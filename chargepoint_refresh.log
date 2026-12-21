@@ -1699,3 +1699,10 @@
 [2026-12-19 15:21:13] Wrote /home/runner/work/Unreachable/Unreachable/alerts_unreachable_gt48.json with 206 alert(s)
 [2026-12-19 15:21:13] Wrote /home/runner/work/Unreachable/Unreachable/unreachable_event_counts.csv with 1,862 rows
 [2026-12-19 15:21:13] Wrote /home/runner/work/Unreachable/Unreachable/status_latest_slim.csv with 1,703 rows
+[2026-12-21 19:38:47] Working dir: /home/runner/work/Unreachable/Unreachable
+[2026-12-21 19:38:47] Fetching stations via getStations…
+[2026-12-21 19:38:59] Fetching status for 1853 stations (concurrency=20)…
+[2026-12-21 19:39:29] Fetching load for 1853 stations (concurrency=20)…
+[2026-12-21 19:40:23] Wrote /home/runner/work/Unreachable/Unreachable/alerts_unreachable_gt48.json with 196 alert(s)
+[2026-12-21 19:40:23] Wrote /home/runner/work/Unreachable/Unreachable/unreachable_event_counts.csv with 1,862 rows
+[2026-12-21 19:40:23] Wrote /home/runner/work/Unreachable/Unreachable/status_latest_slim.csv with 1,703 rows

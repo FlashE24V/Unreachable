@@ -7,7 +7,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-16T14:19:48+00:00",
-    "hours_down": 73.0
+    "hours_down": 125.3
   },
   {
     "stationID": "1:10223291",
@@ -17,7 +17,7 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2026-10-09T15:03:07+00:00",
-    "hours_down": 1704.3
+    "hours_down": 1756.6
   },
   {
     "stationID": "1:104723",
@@ -27,7 +27,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-19T14:13:15+00:00",
-    "hours_down": 721.1
+    "hours_down": 773.5
   },
   {
     "stationID": "1:109787",
@@ -37,7 +37,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-19T08:50:50+00:00",
-    "hours_down": 726.5
+    "hours_down": 778.8
   },
   {
     "stationID": "1:118359",
@@ -47,7 +47,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-05-27T12:48:50+00:00",
-    "hours_down": 4946.5
+    "hours_down": 4998.9
   },
   {
     "stationID": "1:11912731",
@@ -57,7 +57,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-09T19:30:11+00:00",
-    "hours_down": 235.9
+    "hours_down": 288.2
   },
   {
     "stationID": "1:11925611",
@@ -67,7 +67,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2024-12-13T11:19:44+00:00",
-    "hours_down": 17668.0
+    "hours_down": 17720.3
   },
   {
     "stationID": "1:120625",
@@ -77,7 +77,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-19T14:13:31+00:00",
-    "hours_down": 721.1
+    "hours_down": 773.4
   },
   {
     "stationID": "1:121765",
@@ -87,7 +87,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-08-18T04:31:32+00:00",
-    "hours_down": 2962.8
+    "hours_down": 3015.1
   },
   {
     "stationID": "1:122895",
@@ -97,7 +97,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2022-02-27T08:00:04+00:00",
-    "hours_down": 42151.4
+    "hours_down": 42203.7
   },
   {
     "stationID": "1:122919",
@@ -107,7 +107,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2018-12-04T17:15:20+00:00",
-    "hours_down": 70486.1
+    "hours_down": 70538.4
   },
   {
     "stationID": "1:122971",
@@ -117,7 +117,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2022-03-02T03:03:21+00:00",
-    "hours_down": 42084.3
+    "hours_down": 42136.6
   },
   {
     "stationID": "1:122979",
@@ -127,7 +127,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2019-03-07T18:00:07+00:00",
-    "hours_down": 68253.4
+    "hours_down": 68305.7
   },
   {
     "stationID": "1:122989",
@@ -137,7 +137,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2022-03-02T05:40:23+00:00",
-    "hours_down": 42081.7
+    "hours_down": 42134.0
   },
   {
     "stationID": "1:122999",
@@ -147,7 +147,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2022-03-02T03:35:39+00:00",
-    "hours_down": 42083.8
+    "hours_down": 42136.1
   },
   {
     "stationID": "1:12657191",
@@ -157,7 +157,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-10-17T08:56:38+00:00",
-    "hours_down": 10278.4
+    "hours_down": 10330.7
   },
   {
     "stationID": "1:12796101",
@@ -167,7 +167,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-10-17T12:36:37+00:00",
-    "hours_down": 10274.7
+    "hours_down": 10327.1
   },
   {
     "stationID": "1:12796151",
@@ -177,7 +177,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-10-17T12:36:37+00:00",
-    "hours_down": 10274.7
+    "hours_down": 10327.1
   },
   {
     "stationID": "1:12796171",
@@ -187,7 +187,17 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-10-17T12:36:37+00:00",
-    "hours_down": 10274.7
+    "hours_down": 10327.1
+  },
+  {
+    "stationID": "1:13009301",
+    "stationName": "NYC FLEET / DPR_QBSTWTRAIL1",
+    "Address": "1001 Queens Plaza S",
+    "City": "LIC",
+    "State": "New York",
+    "charger_type": "Level 2",
+    "since_iso": "2026-12-18T23:00:39+00:00",
+    "hours_down": 68.7
   },
   {
     "stationID": "1:13040771",
@@ -197,7 +207,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-06T14:18:28+00:00",
-    "hours_down": 1033.0
+    "hours_down": 1085.4
   },
   {
     "stationID": "1:13122791",
@@ -207,7 +217,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-03-18T23:27:33+00:00",
-    "hours_down": 6615.9
+    "hours_down": 6668.2
   },
   {
     "stationID": "1:13123381",
@@ -217,7 +227,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-06-20T00:06:47+00:00",
-    "hours_down": 13143.2
+    "hours_down": 13195.6
   },
   {
     "stationID": "1:13150111",
@@ -227,7 +237,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-02-24T05:37:14+00:00",
-    "hours_down": 7161.7
+    "hours_down": 7214.1
   },
   {
     "stationID": "1:13182391",
@@ -237,7 +247,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-10-18T12:05:18+00:00",
-    "hours_down": 1491.3
+    "hours_down": 1543.6
   },
   {
     "stationID": "1:13219921",
@@ -247,7 +257,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-08-20T21:23:44+00:00",
-    "hours_down": 2898.0
+    "hours_down": 2950.3
   },
   {
     "stationID": "1:13221341",
@@ -257,7 +267,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-09-07T14:34:25+00:00",
-    "hours_down": 11232.8
+    "hours_down": 11285.1
   },
   {
     "stationID": "1:13222741",
@@ -267,7 +277,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-08-12T06:00:53+00:00",
-    "hours_down": 11865.3
+    "hours_down": 11917.7
   },
   {
     "stationID": "1:13223541",
@@ -277,7 +287,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-02T21:01:45+00:00",
-    "hours_down": 402.3
+    "hours_down": 454.6
   },
   {
     "stationID": "1:13223561",
@@ -287,7 +297,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-02T21:01:43+00:00",
-    "hours_down": 402.3
+    "hours_down": 454.6
   },
   {
     "stationID": "1:13223571",
@@ -297,7 +307,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-02T21:01:26+00:00",
-    "hours_down": 402.3
+    "hours_down": 454.6
   },
   {
     "stationID": "1:13223581",
@@ -307,7 +317,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-02T20:59:22+00:00",
-    "hours_down": 402.4
+    "hours_down": 454.7
   },
   {
     "stationID": "1:13223611",
@@ -317,7 +327,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-02T20:59:22+00:00",
-    "hours_down": 402.4
+    "hours_down": 454.7
   },
   {
     "stationID": "1:13223641",
@@ -327,7 +337,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-02T20:58:27+00:00",
-    "hours_down": 402.4
+    "hours_down": 454.7
   },
   {
     "stationID": "1:13227341",
@@ -337,7 +347,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-08-21T06:46:40+00:00",
-    "hours_down": 2888.6
+    "hours_down": 2940.9
   },
   {
     "stationID": "1:13227961",
@@ -347,7 +357,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-12-16T03:58:28+00:00",
-    "hours_down": 8843.4
+    "hours_down": 8895.7
   },
   {
     "stationID": "1:13229601",
@@ -357,7 +367,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-12-26T01:12:33+00:00",
-    "hours_down": 8606.1
+    "hours_down": 8658.5
   },
   {
     "stationID": "1:13233241",
@@ -367,7 +377,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-12-07T02:09:24+00:00",
-    "hours_down": 9061.2
+    "hours_down": 9113.5
   },
   {
     "stationID": "1:13234681",
@@ -377,7 +387,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-13T19:41:37+00:00",
-    "hours_down": 139.7
+    "hours_down": 192.0
   },
   {
     "stationID": "1:13241121",
@@ -387,7 +397,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-09-05T14:38:42+00:00",
-    "hours_down": 11280.7
+    "hours_down": 11333.0
   },
   {
     "stationID": "1:13242111",
@@ -397,7 +407,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-01-25T21:08:21+00:00",
-    "hours_down": 7866.2
+    "hours_down": 7918.5
   },
   {
     "stationID": "1:13242711",
@@ -407,7 +417,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-08-12T22:14:49+00:00",
-    "hours_down": 11849.1
+    "hours_down": 11901.4
   },
   {
     "stationID": "1:13258301",
@@ -417,7 +427,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-07-25T14:40:42+00:00",
-    "hours_down": 12288.7
+    "hours_down": 12341.0
   },
   {
     "stationID": "1:13259221",
@@ -427,7 +437,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-01-27T05:51:23+00:00",
-    "hours_down": 7833.5
+    "hours_down": 7885.8
   },
   {
     "stationID": "1:13260351",
@@ -437,7 +447,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-12-10T18:32:50+00:00",
-    "hours_down": 8972.8
+    "hours_down": 9025.1
   },
   {
     "stationID": "1:13343931",
@@ -447,7 +457,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-09-09T13:29:05+00:00",
-    "hours_down": 2425.9
+    "hours_down": 2478.2
   },
   {
     "stationID": "1:13398561",
@@ -457,7 +467,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-08-19T15:16:06+00:00",
-    "hours_down": 2928.1
+    "hours_down": 2980.4
   },
   {
     "stationID": "1:13584601",
@@ -467,7 +477,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-12-16T13:19:34+00:00",
-    "hours_down": 8834.0
+    "hours_down": 8886.3
   },
   {
     "stationID": "1:13614461",
@@ -477,7 +487,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-08-08T03:38:39+00:00",
-    "hours_down": 3203.7
+    "hours_down": 3256.0
   },
   {
     "stationID": "1:13731151",
@@ -487,7 +497,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-12-17T02:12:01+00:00",
-    "hours_down": 8821.2
+    "hours_down": 8873.5
   },
   {
     "stationID": "1:13733391",
@@ -497,7 +507,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-12-11T21:38:10+00:00",
-    "hours_down": 8945.7
+    "hours_down": 8998.0
   },
   {
     "stationID": "1:13745651",
@@ -507,27 +517,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-01-27T04:46:16+00:00",
-    "hours_down": 7834.6
-  },
-  {
-    "stationID": "1:13746311",
-    "stationName": "NYC FLEET / DSNY_BK13_S1",
-    "Address": "2012 Neptune Ave",
-    "City": "Brooklyn",
-    "State": "New York",
-    "charger_type": "Level 2",
-    "since_iso": "2026-12-10T21:18:10+00:00",
-    "hours_down": 210.1
-  },
-  {
-    "stationID": "1:13746911",
-    "stationName": "NYC FLEET / DDC_HQ-S2",
-    "Address": "30-30 Thomson Ave",
-    "City": "Queens",
-    "State": "New York",
-    "charger_type": "Level 2",
-    "since_iso": "2026-12-14T14:06:24+00:00",
-    "hours_down": 121.2
+    "hours_down": 7886.9
   },
   {
     "stationID": "1:13751061",
@@ -537,7 +527,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-09-07T03:48:17+00:00",
-    "hours_down": 11243.5
+    "hours_down": 11295.9
   },
   {
     "stationID": "1:13752201",
@@ -547,7 +537,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-09-18T13:51:30+00:00",
-    "hours_down": 10969.5
+    "hours_down": 11021.8
   },
   {
     "stationID": "1:13753101",
@@ -557,7 +547,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-09-16T15:27:22+00:00",
-    "hours_down": 11015.9
+    "hours_down": 11068.2
   },
   {
     "stationID": "1:13754501",
@@ -567,7 +557,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-06-11T11:27:15+00:00",
-    "hours_down": 13347.9
+    "hours_down": 13400.2
   },
   {
     "stationID": "1:13758031",
@@ -577,7 +567,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-01-21T10:30:20+00:00",
-    "hours_down": 16732.8
+    "hours_down": 16785.2
   },
   {
     "stationID": "1:13758751",
@@ -587,7 +577,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-01-19T09:49:48+00:00",
-    "hours_down": 8021.5
+    "hours_down": 8073.8
   },
   {
     "stationID": "1:13761461",
@@ -597,7 +587,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-12-17T02:34:40+00:00",
-    "hours_down": 8820.8
+    "hours_down": 8873.1
   },
   {
     "stationID": "1:13762031",
@@ -607,17 +597,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-10-16T22:04:15+00:00",
-    "hours_down": 10289.3
-  },
-  {
-    "stationID": "1:13762951",
-    "stationName": "NYC FLEET / FDNY_405LOT#1",
-    "Address": "418 A Weaver Ave Building 405",
-    "City": "Queens",
-    "State": "New York",
-    "charger_type": "Level 2",
-    "since_iso": "2026-12-16T19:59:36+00:00",
-    "hours_down": 67.4
+    "hours_down": 10341.6
   },
   {
     "stationID": "1:13765241",
@@ -627,7 +607,7 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2026-12-15T21:28:53+00:00",
-    "hours_down": 89.9
+    "hours_down": 142.2
   },
   {
     "stationID": "1:13765601",
@@ -637,7 +617,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-09-15T17:05:12+00:00",
-    "hours_down": 11038.3
+    "hours_down": 11090.6
   },
   {
     "stationID": "1:13766381",
@@ -647,7 +627,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-01-16T21:16:41+00:00",
-    "hours_down": 8082.1
+    "hours_down": 8134.4
   },
   {
     "stationID": "1:13767351",
@@ -657,7 +637,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-17T05:24:04+00:00",
-    "hours_down": 58.0
+    "hours_down": 110.3
   },
   {
     "stationID": "1:13769471",
@@ -667,7 +647,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-11-27T07:05:01+00:00",
-    "hours_down": 9296.3
+    "hours_down": 9348.6
   },
   {
     "stationID": "1:13770661",
@@ -677,7 +657,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-01-26T11:19:18+00:00",
-    "hours_down": 7852.0
+    "hours_down": 7904.4
   },
   {
     "stationID": "1:13890491",
@@ -687,7 +667,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-16T03:49:47+00:00",
-    "hours_down": 83.5
+    "hours_down": 135.8
   },
   {
     "stationID": "1:14029811",
@@ -697,7 +677,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-03-17T19:36:59+00:00",
-    "hours_down": 6643.7
+    "hours_down": 6696.1
   },
   {
     "stationID": "1:14034361",
@@ -707,7 +687,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-09-13T03:52:57+00:00",
-    "hours_down": 11099.5
+    "hours_down": 11151.8
   },
   {
     "stationID": "1:14035981",
@@ -717,7 +697,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-12-04T21:42:18+00:00",
-    "hours_down": 9113.6
+    "hours_down": 9166.0
   },
   {
     "stationID": "1:14036771",
@@ -727,7 +707,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-12-04T20:58:34+00:00",
-    "hours_down": 9114.4
+    "hours_down": 9166.7
   },
   {
     "stationID": "1:14038991",
@@ -737,7 +717,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-12-12T22:32:10+00:00",
-    "hours_down": 8920.8
+    "hours_down": 8973.1
   },
   {
     "stationID": "1:14044641",
@@ -747,7 +727,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2024-12-12T01:36:20+00:00",
-    "hours_down": 17701.7
+    "hours_down": 17754.1
   },
   {
     "stationID": "1:14154071",
@@ -757,7 +737,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-12-15T21:17:06+00:00",
-    "hours_down": 8850.1
+    "hours_down": 8902.4
   },
   {
     "stationID": "1:14156241",
@@ -767,7 +747,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-01-29T18:39:05+00:00",
-    "hours_down": 7772.7
+    "hours_down": 7825.0
   },
   {
     "stationID": "1:14158721",
@@ -777,7 +757,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-12-22T16:44:06+00:00",
-    "hours_down": 8686.6
+    "hours_down": 8738.9
   },
   {
     "stationID": "1:14159271",
@@ -787,7 +767,7 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2025-06-23T14:03:37+00:00",
-    "hours_down": 13057.3
+    "hours_down": 13109.6
   },
   {
     "stationID": "1:14159321",
@@ -797,7 +777,7 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2025-10-30T18:21:22+00:00",
-    "hours_down": 9957.0
+    "hours_down": 10009.3
   },
   {
     "stationID": "1:14159541",
@@ -807,7 +787,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-12-05T04:51:38+00:00",
-    "hours_down": 9106.5
+    "hours_down": 9158.8
   },
   {
     "stationID": "1:14160891",
@@ -817,7 +797,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-12-05T20:24:26+00:00",
-    "hours_down": 9090.9
+    "hours_down": 9143.3
   },
   {
     "stationID": "1:14167031",
@@ -827,7 +807,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-01-29T18:44:53+00:00",
-    "hours_down": 7772.6
+    "hours_down": 7824.9
   },
   {
     "stationID": "1:14167771",
@@ -837,7 +817,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-12-11T18:15:20+00:00",
-    "hours_down": 8949.1
+    "hours_down": 9001.4
   },
   {
     "stationID": "1:14169401",
@@ -847,7 +827,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-10-30T18:04:46+00:00",
-    "hours_down": 9957.3
+    "hours_down": 10009.6
   },
   {
     "stationID": "1:14191331",
@@ -857,7 +837,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-15T00:22:54+00:00",
-    "hours_down": 111.0
+    "hours_down": 163.3
   },
   {
     "stationID": "1:14191571",
@@ -867,17 +847,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-12T21:08:30+00:00",
-    "hours_down": 162.2
-  },
-  {
-    "stationID": "1:14202091",
-    "stationName": "NYC FLEET / DEP_7WARDSI-S7",
-    "Address": "116 K Rd",
-    "City": "New York",
-    "State": "New York",
-    "charger_type": "Level 2",
-    "since_iso": "2026-12-01T14:53:57+00:00",
-    "hours_down": 432.5
+    "hours_down": 214.5
   },
   {
     "stationID": "1:14202551",
@@ -887,7 +857,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-10T18:43:17+00:00",
-    "hours_down": 212.6
+    "hours_down": 265.0
   },
   {
     "stationID": "1:15466671",
@@ -897,7 +867,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-18T01:40:33+00:00",
-    "hours_down": 757.7
+    "hours_down": 810.0
   },
   {
     "stationID": "1:15542291",
@@ -907,7 +877,7 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2026-12-04T13:39:34+00:00",
-    "hours_down": 361.7
+    "hours_down": 414.0
   },
   {
     "stationID": "1:15583741",
@@ -917,7 +887,7 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2024-10-17T14:03:06+00:00",
-    "hours_down": 19033.3
+    "hours_down": 19085.6
   },
   {
     "stationID": "1:15885601",
@@ -927,7 +897,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-12-07T03:49:06+00:00",
-    "hours_down": 9059.5
+    "hours_down": 9111.9
   },
   {
     "stationID": "1:16005261",
@@ -937,7 +907,7 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2026-11-09T12:10:57+00:00",
-    "hours_down": 963.2
+    "hours_down": 1015.5
   },
   {
     "stationID": "1:16064861",
@@ -947,7 +917,7 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2026-07-03T09:52:59+00:00",
-    "hours_down": 4061.5
+    "hours_down": 4113.8
   },
   {
     "stationID": "1:16064871",
@@ -957,7 +927,7 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2026-07-03T09:54:29+00:00",
-    "hours_down": 4061.4
+    "hours_down": 4113.8
   },
   {
     "stationID": "1:160689",
@@ -967,7 +937,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2022-03-02T05:11:11+00:00",
-    "hours_down": 42082.2
+    "hours_down": 42134.5
   },
   {
     "stationID": "1:160931",
@@ -977,7 +947,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2022-03-02T05:26:18+00:00",
-    "hours_down": 42081.9
+    "hours_down": 42134.2
   },
   {
     "stationID": "1:161021",
@@ -987,7 +957,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2022-03-02T05:19:10+00:00",
-    "hours_down": 42082.0
+    "hours_down": 42134.4
   },
   {
     "stationID": "1:16461391",
@@ -997,7 +967,7 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2026-10-21T17:09:21+00:00",
-    "hours_down": 1414.2
+    "hours_down": 1466.5
   },
   {
     "stationID": "1:16461401",
@@ -1007,7 +977,7 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2026-10-21T17:05:22+00:00",
-    "hours_down": 1414.3
+    "hours_down": 1466.6
   },
   {
     "stationID": "1:16991351",
@@ -1017,17 +987,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-07-07T16:46:55+00:00",
-    "hours_down": 3958.6
-  },
-  {
-    "stationID": "1:1757861",
-    "stationName": "NYC FLEET / DPRHIGHWAYP2-S3",
-    "Address": "2900 Flatbush Ave",
-    "City": "Brooklyn",
-    "State": "New York",
-    "charger_type": "Level 2",
-    "since_iso": "2026-12-13T21:22:13+00:00",
-    "hours_down": 138.0
+    "hours_down": 4010.9
   },
   {
     "stationID": "1:1761481",
@@ -1037,7 +997,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-12T20:15:01+00:00",
-    "hours_down": 163.1
+    "hours_down": 215.4
   },
   {
     "stationID": "1:1768131",
@@ -1047,7 +1007,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-09T20:55:48+00:00",
-    "hours_down": 954.4
+    "hours_down": 1006.7
   },
   {
     "stationID": "1:177347",
@@ -1057,7 +1017,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-14T01:47:34+00:00",
-    "hours_down": 133.6
+    "hours_down": 185.9
   },
   {
     "stationID": "1:177617",
@@ -1067,17 +1027,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-14T17:01:49+00:00",
-    "hours_down": 118.3
-  },
-  {
-    "stationID": "1:1777371",
-    "stationName": "NYC FLEET / DPR_CNRSIEPK-S2",
-    "Address": "1501 E 102nd St",
-    "City": "Brooklyn",
-    "State": "New York",
-    "charger_type": "Level 2",
-    "since_iso": "2026-12-16T18:16:41+00:00",
-    "hours_down": 69.1
+    "hours_down": 170.6
   },
   {
     "stationID": "1:1779021",
@@ -1087,7 +1037,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-07-05T13:17:37+00:00",
-    "hours_down": 4010.1
+    "hours_down": 4062.4
   },
   {
     "stationID": "1:178711",
@@ -1097,7 +1047,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2023-10-10T16:30:01+00:00",
-    "hours_down": 27982.9
+    "hours_down": 28035.2
   },
   {
     "stationID": "1:1787751",
@@ -1107,17 +1057,17 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-07T18:57:03+00:00",
-    "hours_down": 284.4
+    "hours_down": 336.7
   },
   {
-    "stationID": "1:1794671",
-    "stationName": "NYC FLEET / NYPDTARU-S2",
-    "Address": "6-04 Little Bay Rd",
-    "City": "Queens",
+    "stationID": "1:1806601",
+    "stationName": "NYC FLEET / DEP_NEWTOWNC-S2",
+    "Address": "267 Greenpoint Ave",
+    "City": "Greenpoint",
     "State": "New York",
     "charger_type": "Level 2",
-    "since_iso": "2026-12-17T14:34:26+00:00",
-    "hours_down": 48.8
+    "since_iso": "2026-12-19T19:07:03+00:00",
+    "hours_down": 48.6
   },
   {
     "stationID": "1:182739",
@@ -1127,7 +1077,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-17T02:37:04+00:00",
-    "hours_down": 60.7
+    "hours_down": 113.1
   },
   {
     "stationID": "1:182805",
@@ -1137,7 +1087,17 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-09T16:03:21+00:00",
-    "hours_down": 239.3
+    "hours_down": 291.6
+  },
+  {
+    "stationID": "1:182999",
+    "stationName": "NYC FLEET / DSNY_BK05-3",
+    "Address": "525 Johnson Ave",
+    "City": "Brooklyn",
+    "State": "New York",
+    "charger_type": "Level 2",
+    "since_iso": "2026-12-19T11:42:02+00:00",
+    "hours_down": 56.0
   },
   {
     "stationID": "1:183227",
@@ -1147,7 +1107,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-12T00:51:04+00:00",
-    "hours_down": 182.5
+    "hours_down": 234.8
   },
   {
     "stationID": "1:183835",
@@ -1157,7 +1117,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-07-05T08:39:15+00:00",
-    "hours_down": 4014.7
+    "hours_down": 4067.0
   },
   {
     "stationID": "1:183883",
@@ -1167,7 +1127,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-14T08:05:26+00:00",
-    "hours_down": 127.3
+    "hours_down": 179.6
   },
   {
     "stationID": "1:18445701",
@@ -1177,7 +1137,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-08-15T10:18:25.389312+00:00",
-    "hours_down": 3029.0
+    "hours_down": 3081.4
   },
   {
     "stationID": "1:1852151",
@@ -1187,7 +1147,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2024-03-22T16:44:54+00:00",
-    "hours_down": 24046.6
+    "hours_down": 24098.9
   },
   {
     "stationID": "1:1857511",
@@ -1197,7 +1157,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-06-04T10:40:27+00:00",
-    "hours_down": 4756.7
+    "hours_down": 4809.0
   },
   {
     "stationID": "1:186671",
@@ -1207,7 +1167,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-04-04T11:11:00+00:00",
-    "hours_down": 6220.2
+    "hours_down": 6272.5
   },
   {
     "stationID": "1:186699",
@@ -1217,7 +1177,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-04-04T11:13:53+00:00",
-    "hours_down": 6220.1
+    "hours_down": 6272.4
   },
   {
     "stationID": "1:186707",
@@ -1227,7 +1187,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-08-05T18:34:40+00:00",
-    "hours_down": 3260.8
+    "hours_down": 3313.1
   },
   {
     "stationID": "1:186727",
@@ -1237,17 +1197,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-04-04T11:11:00+00:00",
-    "hours_down": 6220.2
-  },
-  {
-    "stationID": "1:186861",
-    "stationName": "NYC FLEET / DEP_HILLVW1A-B",
-    "Address": "123 Hillview Ave",
-    "City": "Yonkers",
-    "State": "New York",
-    "charger_type": "Level 2",
-    "since_iso": "2026-12-17T14:55:04+00:00",
-    "hours_down": 48.4
+    "hours_down": 6272.5
   },
   {
     "stationID": "1:186879",
@@ -1257,7 +1207,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-10-28T13:38:03+00:00",
-    "hours_down": 1249.7
+    "hours_down": 1302.0
   },
   {
     "stationID": "1:186973",
@@ -1267,7 +1217,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-04-04T11:11:00+00:00",
-    "hours_down": 6220.2
+    "hours_down": 6272.5
   },
   {
     "stationID": "1:187203",
@@ -1277,7 +1227,17 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-16T14:33:07+00:00",
-    "hours_down": 72.8
+    "hours_down": 125.1
+  },
+  {
+    "stationID": "1:1885331",
+    "stationName": "NYC FLEET / DPRQNSSHOPS2A-B",
+    "Address": "8298 88th Pl",
+    "City": "Flushing",
+    "State": "New York",
+    "charger_type": "Level 2",
+    "since_iso": "2026-12-18T18:17:41+00:00",
+    "hours_down": 73.4
   },
   {
     "stationID": "1:1892561",
@@ -1287,7 +1247,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-09-29T02:24:45+00:00",
-    "hours_down": 1956.9
+    "hours_down": 2009.3
   },
   {
     "stationID": "1:191463",
@@ -1297,7 +1257,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-16T11:05:03+00:00",
-    "hours_down": 796.3
+    "hours_down": 848.6
   },
   {
     "stationID": "1:191639",
@@ -1307,7 +1267,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-17T17:58:19+00:00",
-    "hours_down": 765.4
+    "hours_down": 817.7
   },
   {
     "stationID": "1:191677",
@@ -1317,7 +1277,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-19T14:13:22+00:00",
-    "hours_down": 721.1
+    "hours_down": 773.5
   },
   {
     "stationID": "1:191679",
@@ -1327,7 +1287,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-19T14:13:31+00:00",
-    "hours_down": 721.1
+    "hours_down": 773.4
   },
   {
     "stationID": "1:191681",
@@ -1337,7 +1297,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-19T14:13:34+00:00",
-    "hours_down": 721.1
+    "hours_down": 773.4
   },
   {
     "stationID": "1:191689",
@@ -1347,7 +1307,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-19T14:12:35+00:00",
-    "hours_down": 721.1
+    "hours_down": 773.5
   },
   {
     "stationID": "1:193731",
@@ -1357,7 +1317,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-21T21:14:27+00:00",
-    "hours_down": 666.1
+    "hours_down": 718.4
   },
   {
     "stationID": "1:19586151",
@@ -1367,7 +1327,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-04-03T10:40:07.517515+00:00",
-    "hours_down": 6244.7
+    "hours_down": 6297.0
   },
   {
     "stationID": "1:19590191",
@@ -1377,7 +1337,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-04-03T01:09:08+00:00",
-    "hours_down": 6254.2
+    "hours_down": 6306.5
   },
   {
     "stationID": "1:19590211",
@@ -1387,7 +1347,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-04-02T08:13:38+00:00",
-    "hours_down": 6271.1
+    "hours_down": 6323.4
   },
   {
     "stationID": "1:19590221",
@@ -1397,7 +1357,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-04-02T13:03:36+00:00",
-    "hours_down": 6266.3
+    "hours_down": 6318.6
   },
   {
     "stationID": "1:19590411",
@@ -1407,7 +1367,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-10-18T06:48:54+00:00",
-    "hours_down": 1496.5
+    "hours_down": 1548.9
   },
   {
     "stationID": "1:19957061",
@@ -1417,17 +1377,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-06-25T16:17:34.584840+00:00",
-    "hours_down": 4247.1
-  },
-  {
-    "stationID": "1:20036711",
-    "stationName": "NYC FLEET / DPR_FPBND_6_L3",
-    "Address": "1-01 Forest Park Drive",
-    "City": "Woodhaven",
-    "State": "New York",
-    "charger_type": "Level 3",
-    "since_iso": "2026-12-16T13:50:46+00:00",
-    "hours_down": 73.5
+    "hours_down": 4299.4
   },
   {
     "stationID": "1:20036991",
@@ -1437,7 +1387,7 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2026-12-14T17:56:54+00:00",
-    "hours_down": 117.4
+    "hours_down": 169.7
   },
   {
     "stationID": "1:20037001",
@@ -1447,7 +1397,7 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2026-08-11T10:46:45.628603+00:00",
-    "hours_down": 3124.6
+    "hours_down": 3176.9
   },
   {
     "stationID": "1:20037021",
@@ -1457,7 +1407,7 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2026-08-11T10:46:45.628603+00:00",
-    "hours_down": 3124.6
+    "hours_down": 3176.9
   },
   {
     "stationID": "1:20037061",
@@ -1467,7 +1417,7 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2026-08-11T10:46:45.628603+00:00",
-    "hours_down": 3124.6
+    "hours_down": 3176.9
   },
   {
     "stationID": "1:2009811",
@@ -1477,7 +1427,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-08-21T16:23:47+00:00",
-    "hours_down": 2879.0
+    "hours_down": 2931.3
   },
   {
     "stationID": "1:20448151",
@@ -1487,7 +1437,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-16T13:04:34+00:00",
-    "hours_down": 74.3
+    "hours_down": 126.6
   },
   {
     "stationID": "1:20471541",
@@ -1497,7 +1447,17 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2026-12-12T03:00:03+00:00",
-    "hours_down": 180.4
+    "hours_down": 232.7
+  },
+  {
+    "stationID": "1:206255",
+    "stationName": "NYC FLEET / DEP_LFRK107+108",
+    "Address": "96-08 57th Ave",
+    "City": "Corona",
+    "State": "New York",
+    "charger_type": "Level 2",
+    "since_iso": "2026-12-18T12:51:12+00:00",
+    "hours_down": 78.8
   },
   {
     "stationID": "1:2090131",
@@ -1507,7 +1467,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-03-20T18:30:23+00:00",
-    "hours_down": 6572.8
+    "hours_down": 6625.2
   },
   {
     "stationID": "1:210341",
@@ -1517,7 +1477,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2019-03-19T12:59:30+00:00",
-    "hours_down": 67970.4
+    "hours_down": 68022.7
   },
   {
     "stationID": "1:210389",
@@ -1527,7 +1487,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2022-03-02T05:21:31+00:00",
-    "hours_down": 42082.0
+    "hours_down": 42134.3
   },
   {
     "stationID": "1:210589",
@@ -1537,7 +1497,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2022-03-02T05:45:15+00:00",
-    "hours_down": 42081.6
+    "hours_down": 42133.9
   },
   {
     "stationID": "1:210599",
@@ -1547,7 +1507,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2022-03-02T05:46:19+00:00",
-    "hours_down": 42081.6
+    "hours_down": 42133.9
   },
   {
     "stationID": "1:211597",
@@ -1557,7 +1517,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-10-14T16:36:40+00:00",
-    "hours_down": 1582.7
+    "hours_down": 1635.1
   },
   {
     "stationID": "1:213891",
@@ -1567,7 +1527,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-19T14:13:31+00:00",
-    "hours_down": 721.1
+    "hours_down": 773.4
   },
   {
     "stationID": "1:217825",
@@ -1577,7 +1537,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2023-09-19T13:43:30+00:00",
-    "hours_down": 28489.6
+    "hours_down": 28541.9
   },
   {
     "stationID": "1:217857",
@@ -1587,7 +1547,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2023-09-19T13:33:52+00:00",
-    "hours_down": 28489.8
+    "hours_down": 28542.1
   },
   {
     "stationID": "1:287871",
@@ -1597,7 +1557,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-11T20:49:42+00:00",
-    "hours_down": 906.5
+    "hours_down": 958.8
   },
   {
     "stationID": "1:287931",
@@ -1607,17 +1567,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-16T04:32:41+00:00",
-    "hours_down": 82.8
-  },
-  {
-    "stationID": "1:288501",
-    "stationName": "NYC FLEET / DOH_BEDFORDHCS1",
-    "Address": "515 Putnam Ave",
-    "City": "Bedford-Stuyvesant",
-    "State": "New York",
-    "charger_type": "Level 2",
-    "since_iso": "2026-12-16T18:13:36+00:00",
-    "hours_down": 69.1
+    "hours_down": 135.1
   },
   {
     "stationID": "1:288521",
@@ -1627,7 +1577,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-13T17:55:39+00:00",
-    "hours_down": 861.4
+    "hours_down": 913.7
   },
   {
     "stationID": "1:288551",
@@ -1637,7 +1587,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-12T11:31:30+00:00",
-    "hours_down": 891.8
+    "hours_down": 944.1
   },
   {
     "stationID": "1:288571",
@@ -1647,7 +1597,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-16T07:59:44+00:00",
-    "hours_down": 799.4
+    "hours_down": 851.7
   },
   {
     "stationID": "1:315531",
@@ -1657,17 +1607,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2021-09-13T20:37:43+00:00",
-    "hours_down": 46146.7
-  },
-  {
-    "stationID": "1:315561",
-    "stationName": "NYC FLEET / DPRCUNINGHM-S2",
-    "Address": "Fresh Meadows Cunningham parking lot",
-    "City": "Queens",
-    "State": "New York",
-    "charger_type": "Level 2",
-    "since_iso": "2026-12-16T21:38:04+00:00",
-    "hours_down": 65.7
+    "hours_down": 46199.0
   },
   {
     "stationID": "1:315681",
@@ -1677,17 +1617,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-15T21:21:10+00:00",
-    "hours_down": 90.0
-  },
-  {
-    "stationID": "1:315701",
-    "stationName": "NYC FLEET / DOTFLATLANDS-S1",
-    "Address": "928 E 76th St",
-    "City": "Canarsie",
-    "State": "New York",
-    "charger_type": "Level 2",
-    "since_iso": "2026-12-17T15:07:47+00:00",
-    "hours_down": 48.2
+    "hours_down": 142.3
   },
   {
     "stationID": "1:315761",
@@ -1697,7 +1627,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-03-28T07:06:32+00:00",
-    "hours_down": 15152.2
+    "hours_down": 15204.6
   },
   {
     "stationID": "1:454551",
@@ -1707,7 +1637,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2023-01-19T13:56:35+00:00",
-    "hours_down": 34321.4
+    "hours_down": 34373.7
   },
   {
     "stationID": "1:456531",
@@ -1717,17 +1647,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-06-05T12:06:02+00:00",
-    "hours_down": 4731.3
-  },
-  {
-    "stationID": "1:459451",
-    "stationName": "NYC FLEET / DOC_DIVISION-1",
-    "Address": "Hillside Ave",
-    "City": "Bronx",
-    "State": "New York",
-    "charger_type": "Level 2",
-    "since_iso": "2026-12-15T18:36:14+00:00",
-    "hours_down": 92.7
+    "hours_down": 4783.6
   },
   {
     "stationID": "1:5417961",
@@ -1737,7 +1657,7 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2026-03-17T19:36:53+00:00",
-    "hours_down": 6643.7
+    "hours_down": 6696.1
   },
   {
     "stationID": "1:5489001",
@@ -1747,7 +1667,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-09T14:06:47+00:00",
-    "hours_down": 241.2
+    "hours_down": 293.6
   },
   {
     "stationID": "1:5489011",
@@ -1757,7 +1677,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-09T14:06:47+00:00",
-    "hours_down": 241.2
+    "hours_down": 293.6
   },
   {
     "stationID": "1:5489021",
@@ -1767,7 +1687,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-07T09:11:09+00:00",
-    "hours_down": 294.2
+    "hours_down": 346.5
   },
   {
     "stationID": "1:5525641",
@@ -1777,7 +1697,7 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2025-02-03T16:23:29+00:00",
-    "hours_down": 16415.0
+    "hours_down": 16467.3
   },
   {
     "stationID": "1:5525701",
@@ -1787,7 +1707,17 @@
     "State": "New York",
     "charger_type": "Level 3",
     "since_iso": "2025-02-03T16:22:57+00:00",
-    "hours_down": 16415.0
+    "hours_down": 16467.3
+  },
+  {
+    "stationID": "1:5621631",
+    "stationName": "NYC FLEET / DPROCBRZAC_1_L3",
+    "Address": "625 Father Capodanno Blvd",
+    "City": "Staten Island",
+    "State": "New York",
+    "charger_type": "Level 3",
+    "since_iso": "2026-12-19T15:15:09+00:00",
+    "hours_down": 52.4
   },
   {
     "stationID": "1:684251",
@@ -1797,7 +1727,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-08-24T18:55:26+00:00",
-    "hours_down": 2804.4
+    "hours_down": 2856.7
   },
   {
     "stationID": "1:709641",
@@ -1807,7 +1737,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-17T04:36:31+00:00",
-    "hours_down": 58.7
+    "hours_down": 111.1
   },
   {
     "stationID": "1:709761",
@@ -1817,17 +1747,17 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-10-22T20:39:23+00:00",
-    "hours_down": 1386.7
+    "hours_down": 1439.0
   },
   {
-    "stationID": "1:710441",
-    "stationName": "NYC FLEET / DPRSLTENNIS-S1",
+    "stationID": "1:711231",
+    "stationName": "NYC FLEET / DPRSLTENNIS-S2",
     "Address": "42 Revere St",
-    "City": "Silver Lake",
+    "City": "Staten Island",
     "State": "New York",
     "charger_type": "Level 2",
-    "since_iso": "2026-12-16T18:45:30+00:00",
-    "hours_down": 68.6
+    "since_iso": "2026-12-18T21:26:55+00:00",
+    "hours_down": 70.2
   },
   {
     "stationID": "1:715791",
@@ -1837,7 +1767,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-06T10:42:07+00:00",
-    "hours_down": 1036.7
+    "hours_down": 1089.0
   },
   {
     "stationID": "1:7177831",
@@ -1847,7 +1777,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2022-04-08T18:58:21+00:00",
-    "hours_down": 41180.4
+    "hours_down": 41232.7
   },
   {
     "stationID": "1:722501",
@@ -1857,7 +1787,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-13T21:30:02+00:00",
-    "hours_down": 137.9
+    "hours_down": 190.2
   },
   {
     "stationID": "1:724161",
@@ -1867,7 +1797,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-17T04:23:19+00:00",
-    "hours_down": 59.0
+    "hours_down": 111.3
   },
   {
     "stationID": "1:725141",
@@ -1877,7 +1807,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-09-18T23:43:48+00:00",
-    "hours_down": 2199.6
+    "hours_down": 2251.9
   },
   {
     "stationID": "1:726291",
@@ -1887,7 +1817,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-17T20:59:17+00:00",
-    "hours_down": 762.4
+    "hours_down": 814.7
   },
   {
     "stationID": "1:727381",
@@ -1897,7 +1827,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-25T13:28:56+00:00",
-    "hours_down": 577.9
+    "hours_down": 630.2
   },
   {
     "stationID": "1:72863",
@@ -1907,7 +1837,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2022-01-01T05:46:42+00:00",
-    "hours_down": 43521.6
+    "hours_down": 43573.9
   },
   {
     "stationID": "1:731301",
@@ -1917,17 +1847,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-10-01T05:29:54+00:00",
-    "hours_down": 10665.9
-  },
-  {
-    "stationID": "1:732601",
-    "stationName": "NYC FLEET / NYPDACADEMY-S2",
-    "Address": "3529 College Point Blvd",
-    "City": "Flushing",
-    "State": "New York",
-    "charger_type": "Level 2",
-    "since_iso": "2026-12-15T16:05:46+00:00",
-    "hours_down": 95.3
+    "hours_down": 10718.2
   },
   {
     "stationID": "1:784111",
@@ -1937,7 +1857,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-03-10T01:24:14+00:00",
-    "hours_down": 6829.9
+    "hours_down": 6882.3
   },
   {
     "stationID": "1:784451",
@@ -1947,7 +1867,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2025-09-04T21:18:18+00:00",
-    "hours_down": 11298.0
+    "hours_down": 11350.4
   },
   {
     "stationID": "1:789681",
@@ -1957,7 +1877,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-07-03T00:21:34+00:00",
-    "hours_down": 4071.0
+    "hours_down": 4123.3
   },
   {
     "stationID": "1:790201",
@@ -1967,7 +1887,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-08-21T04:10:18+00:00",
-    "hours_down": 2891.2
+    "hours_down": 2943.5
   },
   {
     "stationID": "1:792581",
@@ -1977,7 +1897,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2024-03-11T14:53:55+00:00",
-    "hours_down": 24312.5
+    "hours_down": 24364.8
   },
   {
     "stationID": "1:795241",
@@ -1987,7 +1907,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-13T21:01:14+00:00",
-    "hours_down": 138.3
+    "hours_down": 190.7
   },
   {
     "stationID": "1:7980041",
@@ -1997,7 +1917,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-11-27T13:04:00+00:00",
-    "hours_down": 530.3
+    "hours_down": 582.6
   },
   {
     "stationID": "1:7980111",
@@ -2007,37 +1927,17 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-08-30T03:33:21+00:00",
-    "hours_down": 2675.8
+    "hours_down": 2728.1
   },
   {
-    "stationID": "1:799051",
-    "stationName": "NYC FLEET / DOC_HAZENLOT-S1",
+    "stationID": "1:799791",
+    "stationName": "NYC FLEET / DOC_HAZENLOT-S2",
     "Address": "Hazen St",
     "City": "Rikers Island",
     "State": "New York",
     "charger_type": "Level 2",
-    "since_iso": "2026-12-10T22:30:48+00:00",
-    "hours_down": 208.8
-  },
-  {
-    "stationID": "1:801131",
-    "stationName": "NYC FLEET / DPRFTTOTTEN-S1",
-    "Address": "Murray Ave",
-    "City": "Fort Totten",
-    "State": "New York",
-    "charger_type": "Level 2",
-    "since_iso": "2026-12-14T17:45:17+00:00",
-    "hours_down": 117.6
-  },
-  {
-    "stationID": "1:801551",
-    "stationName": "NYC FLEET / DOC_HAZENLOT-S3",
-    "Address": "Hazen St",
-    "City": "Rikers Island",
-    "State": "New York",
-    "charger_type": "Level 2",
-    "since_iso": "2026-12-15T00:09:58+00:00",
-    "hours_down": 111.2
+    "since_iso": "2026-12-18T23:14:42+00:00",
+    "hours_down": 68.4
   },
   {
     "stationID": "1:807831",
@@ -2047,7 +1947,7 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2026-12-09T12:15:14+00:00",
-    "hours_down": 243.1
+    "hours_down": 295.4
   },
   {
     "stationID": "1:89219",
@@ -2057,6 +1957,6 @@
     "State": "New York",
     "charger_type": "Level 2",
     "since_iso": "2022-03-02T05:23:07+00:00",
-    "hours_down": 42082.0
+    "hours_down": 42134.3
   }
 ]
